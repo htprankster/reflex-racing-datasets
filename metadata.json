@@ -1,22 +1,22 @@
 [
   {
     "status": {
-      "leaderboards": "paused",
-      "rss": "paused"
+      "leaderboards": "active",
+      "rss": "active"
     },
     "last_updated": {
-      "leaderboards": "1797594720",
-      "rss": "1797594187"
+      "leaderboards": "1797599520",
+      "rss": "1797598987"
     },
     "sha256": {
       "leaderboards": {
         "ldb_activity.json": "bd40f63f3094fe05c5c12464140ed21991878ec801dd7f9d2fd69c7c6b0c1e29",
         "ldb_maps.json": "2c6708193ca77626e6cfb091329ee0f3536b605229db18b8a074ef6aa17f449d",
-        "ldb_players.json": "777317a4dc1478f21f6524f850636cafeb0defa14923a088d23553eebcc0373c",
+        "ldb_players.json": "7423fc76c6769009a8800978c34739c6414748a457cc3cd206ede8578e81b2ee",
         "ldb_records.json": "a665d0c767bbd7b14fe2fc8155383326074aa066a1e2c02ce518ca691a2a0bdc",
-        "racestats.sqlite": "1b6b84b34fa60ce2571190d9da318222e157d5463bb191dfda5d6d5466abe955",
+        "racestats.sqlite": "a5d5158f00b353c11365ffd2ab6a5e2b6a52b998961c737452fa134f8cea5ede",
         "ldb_noedit_maps.json": "1d3b2b237c09745019846ac7b66f0ab3515e80e1438e2e3abf54773f50b40968",
-        "ldb_noedit_players.json": "1b6bc4e45de53645c1b183435cba6fbd991fbae3b615f73ee8216b6b416d9966",
+        "ldb_noedit_players.json": "be0ba2471ae84af69b52ab85d2fbae9113327b3542588ef7b60f97a7db210ab2",
         "ldb_noedit_records.json": "a665d0c767bbd7b14fe2fc8155383326074aa066a1e2c02ce518ca691a2a0bdc"
       },
       "rss": {
